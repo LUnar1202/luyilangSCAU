@@ -1,0 +1,11 @@
+{
+  "out": "results/resolution84",
+  "size": 84,
+  "pre_steps": 800,
+  "branch_steps": 240,
+  "batch": 48,
+  "meta_query": 5,
+  "inner_lr": 0.12,
+  "align": 1.0,
+  "seed": 2026
+}

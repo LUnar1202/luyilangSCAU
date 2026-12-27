@@ -1,0 +1,7 @@
+{
+  "samples": 360,
+  "accuracy": 0.45,
+  "max_score_error": 4.410743713378906e-06,
+  "agreement": 360,
+  "model_bytes": 664092
+}
