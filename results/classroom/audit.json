@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checked_tasks": 880,
+  "checked_groups": 112,
+  "onnx_parity_samples": 360,
+  "verified_figures": 5
+}

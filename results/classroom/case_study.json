@@ -1,0 +1,28 @@
+{
+  "episode": 0,
+  "image": "NEU-DET/validation/images/scratches/scratches_265.jpg",
+  "classes": [
+    "patches",
+    "scratches",
+    "inclusion",
+    "pitted_surface",
+    "rolled-in_scale"
+  ],
+  "actual": "scratches",
+  "clean": "scratches",
+  "contrast_025": "rolled-in_scale",
+  "clean_scores": [
+    -0.07971081137657166,
+    0.7958828210830688,
+    0.3457801938056946,
+    0.3152230381965637,
+    0.3631286323070526
+  ],
+  "low_scores": [
+    -0.18554916977882385,
+    0.569454550743103,
+    0.7845185995101929,
+    0.5321993231773376,
+    0.7932281494140625
+  ]
+}
