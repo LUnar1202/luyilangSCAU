@@ -1,0 +1,31 @@
+{
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "chinese": {
+    "crazing": "龟裂",
+    "inclusion": "夹杂",
+    "patches": "斑块",
+    "pitted_surface": "麻点",
+    "scratches": "划痕",
+    "rolled-in_scale": "轧入氧化皮"
+  },
+  "size": 48,
+  "examples": {
+    "example.jpg": {
+      "image": "NEU-DET/validation/images/crazing/crazing_241.jpg",
+      "actual": "crazing",
+      "predicted": "crazing"
+    },
+    "example_correct.jpg": {
+      "image": "NEU-DET/validation/images/crazing/crazing_241.jpg",
+      "actual": "crazing",
+      "predicted": "crazing"
+    }
+  }
+}

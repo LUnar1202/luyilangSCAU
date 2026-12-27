@@ -1,0 +1,6 @@
+{
+  "torch": "2.6.0+cu124",
+  "device": "cuda",
+  "accelerator": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "parameters": 157888
+}

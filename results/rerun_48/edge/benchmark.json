@@ -1,0 +1,18 @@
+{
+  "platform": "Windows-10-10.0.26200-SP0",
+  "cpu": "AMD Ryzen 7 7435H",
+  "cpu_identifier": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "ort": "1.30.0",
+  "threads": 2,
+  "batch": 1,
+  "repeats": 200,
+  "warmup": 20,
+  "model_load_ms": 64.32029977440834,
+  "inference_p50_ms": 0.6607,
+  "inference_p95_ms": 0.7197699999999999,
+  "decode_infer_p50_ms": 1.1185,
+  "decode_infer_p95_ms": 1.2063299999999997,
+  "rss_mib": 59.51171875,
+  "rss_increase_mib": 11.2421875,
+  "peak_working_set_mib": 59.51171875
+}
