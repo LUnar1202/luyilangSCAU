@@ -1,0 +1,47 @@
+{
+  "episodes": 200,
+  "query_per_class": 10,
+  "ways": 5,
+  "task_seed": 2026,
+  "reference_per_base_class": 16,
+  "support_views": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      0.85
+    ],
+    [
+      1.2,
+      1.15
+    ]
+  ],
+  "conditions": {
+    "clean": [
+      1.0,
+      1.0
+    ],
+    "dark": [
+      0.65,
+      1.0
+    ],
+    "bright": [
+      1.35,
+      1.0
+    ],
+    "contrast_075": [
+      1.0,
+      0.75
+    ],
+    "contrast_050": [
+      1.0,
+      0.5
+    ],
+    "contrast_025": [
+      1.0,
+      0.25
+    ]
+  }
+}
